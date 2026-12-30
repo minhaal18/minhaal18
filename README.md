@@ -1,12 +1,12 @@
 Hi, I'm Minhaal! 👋
 
-Aspiring Software Developer & Researcher
+Aspiring Cloud Architect & Software Developer
 
+💻 Programming: C, Python
+🌐 Web Development: HTML
+☁️ Interested in Cloud Computing & Cloud Architecture
+🔬 Passionate about Technology & Problem-Solving
+🎨 Editing & Design: Canva, CapCut
+🤝 Leadership & Teamwork
 
--💻 Learning C Programming
--🔬 Interested in Technology & Problem-Solving
--🎨 Editing & Design: Canva, CapCut
--🤝 Leadership & Teamwork
--🚀 Open to Internships and Learning Opportunities
-
-Learn • Code • Create • Grow
+Learn • Code • Create • Grow 🚀
